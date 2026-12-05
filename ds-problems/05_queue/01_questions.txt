@@ -1,0 +1,253 @@
+# **Queue Questions Practice List**
+
+
+
+DSA Preparation
+
+25–35 Questions
+
+
+
+**Total target:** 25–35 questions\
+**Minimum strong foundation:** 15 important questions\
+**Estimated time:** 10–15 days
+
+Queue is an important DSA topic used in scheduling, BFS, level-order traversal, task processing, and producer-consumer systems.
+
+The key concept is **FIFO (First In, First Out)**.
+
+## **How to Study Queue**
+
+For every queue problem, ask:
+
+1. Should I use a normal queue, deque, or priority queue?
+2. Where should elements be inserted?
+3. From which end should elements be removed?
+4. Do I need FIFO or priority-based processing?
+5. Should I maintain a fixed-size queue?
+6. Can I optimize the solution using a deque or heap?
+
+## **Pattern 1: Basic Queue Problems**
+
+1. Implement Queue using Array
+2. Implement Queue using Linked List
+3. Implement Circular Queue – LeetCode 622
+4. Implement Queue using Stacks – LeetCode 232
+5. Implement Stack using Queues – LeetCode 225
+6. Design Front Middle Back Queue – LeetCode 1670
+
+**What this pattern teaches:**
+
+- FIFO behavior.
+- Enqueue and dequeue operations.
+- Front and rear pointers.
+- Circular queue implementation.
+- Queue implementation using other data structures.
+- Handling overflow and underflow.
+
+## **Pattern 2: Deque (Double Ended Queue)**
+
+1. Design Circular Deque – LeetCode 641
+2. Sliding Window Maximum – LeetCode 239
+3. First Negative Integer in Every Window of Size K
+4. Sliding Window Minimum
+5. Shortest Subarray with Sum at Least K – LeetCode 862
+
+**What this pattern teaches:**
+
+- Insert and remove elements from both ends.
+- Maintain a fixed-size window.
+- Remove expired elements.
+- Maintain maximum or minimum candidates.
+- Understand monotonic deque.
+
+## **Pattern 3: BFS Using Queue**
+
+1. Binary Tree Level Order Traversal – LeetCode 102
+2. Binary Tree Zigzag Level Order Traversal – LeetCode 103
+3. Binary Tree Right Side View – LeetCode 199
+4. Average of Levels in Binary Tree – LeetCode 637
+5. Minimum Depth of Binary Tree – LeetCode 111
+6. Maximum Level Sum of a Binary Tree – LeetCode 1161
+
+**What this pattern teaches:**
+
+- Breadth-First Search.
+- Level-by-level traversal.
+- Processing nodes using queues.
+- Tracking the number of nodes at each level.
+- Finding shortest depth in an unweighted tree.
+
+## **Pattern 4: Graph BFS Problems**
+
+1. Number of Islands – LeetCode 200
+2. Rotting Oranges – LeetCode 994
+3. 01 Matrix – LeetCode 542
+4. Shortest Path in Binary Matrix – LeetCode 1091
+5. Open the Lock – LeetCode 752
+6. Snakes and Ladders – LeetCode 909
+7. Word Ladder – LeetCode 127
+
+**What this pattern teaches:**
+
+- BFS traversal in graphs.
+- Visited array or set.
+- Multi-source BFS.
+- Shortest path in unweighted graphs.
+- Level-based distance calculation.
+- Avoiding repeated node processing.
+
+## **Pattern 5: Priority Queue / Heap**
+
+1. Kth Largest Element in an Array – LeetCode 215
+2. Top K Frequent Elements – LeetCode 347
+3. K Closest Points to Origin – LeetCode 973
+4. Find Median from Data Stream – LeetCode 295
+5. Merge K Sorted Lists – LeetCode 23
+6. Task Scheduler – LeetCode 621
+7. Reorganize String – LeetCode 767
+
+**What this pattern teaches:**
+
+- Min Heap and Max Heap.
+- Priority-based processing.
+- Finding top K elements.
+- Maintaining running median.
+- Merging sorted collections.
+- Greedy algorithms with priority queues.
+
+## **Pattern 6: Queue-Based Scheduling and Simulation**
+
+1. Dota2 Senate – LeetCode 649
+2. Reveal Cards In Increasing Order – LeetCode 950
+3. Time Needed to Buy Tickets – LeetCode 2073
+4. Number of Recent Calls – LeetCode 933
+5. Design Hit Counter
+6. Moving Average from Data Stream – LeetCode 346
+
+**What this pattern teaches:**
+
+- Simulating real-world queues.
+- Managing processing order.
+- Handling time-based events.
+- Maintaining recent requests.
+- Implementing streaming data structures.
+
+## **Most Important 15 Queue Questions**
+
+Follow this order first:
+
+| No. | Problem                                  | LeetCode |
+| --- | ---------------------------------------- | -------- |
+| 1   | Implement Queue using Stacks             | 232      |
+| 2   | Implement Stack using Queues             | 225      |
+| 3   | Design Circular Queue                    | 622      |
+| 4   | Design Circular Deque                    | 641      |
+| 5   | Number of Recent Calls                   | 933      |
+| 6   | Moving Average from Data Stream          | 346      |
+| 7   | Binary Tree Level Order Traversal        | 102      |
+| 8   | Binary Tree Zigzag Level Order Traversal | 103      |
+| 9   | Rotting Oranges                          | 994      |
+| 10  | Number of Islands                        | 200      |
+| 11  | 01 Matrix                                | 542      |
+| 12  | Shortest Path in Binary Matrix           | 1091     |
+| 13  | Kth Largest Element in an Array          | 215      |
+| 14  | Top K Frequent Elements                  | 347      |
+| 15  | Sliding Window Maximum                   | 239      |
+
+## **12-Day Queue Practice Plan**
+
+| Day    | Topic              | Questions                                                                            |
+| ------ | ------------------ | ------------------------------------------------------------------------------------ |
+| Day 1  | Basic Queue        | Array, Linked List, Queue using Stacks                                               |
+| Day 2  | Circular Queue     | Circular Queue, Circular Deque, Stack using Queues                                   |
+| Day 3  | Deque              | Sliding Window Maximum, Sliding Window Minimum                                       |
+| Day 4  | Queue Applications | First Negative in Window, Recent Calls, Moving Average                               |
+| Day 5  | Tree BFS           | Level Order, Zigzag Traversal, Right Side View                                       |
+| Day 6  | Tree BFS           | Minimum Depth, Average of Levels, Maximum Level Sum                                  |
+| Day 7  | Graph BFS          | Number of Islands, Rotting Oranges                                                   |
+| Day 8  | Graph BFS          | 01 Matrix, Shortest Path in Binary Matrix                                            |
+| Day 9  | Graph BFS          | Open the Lock, Snakes and Ladders, Word Ladder                                       |
+| Day 10 | Priority Queue     | Kth Largest, Top K Frequent, K Closest Points                                        |
+| Day 11 | Advanced Heap      | Find Median, Merge K Sorted Lists, Task Scheduler                                    |
+| Day 12 | Revision           | Circular Queue, Level Order, Rotting Oranges, Top K Frequent, Sliding Window Maximum |
+
+## **Queue Concepts You Must Master**
+
+| Concept          | Usage                          |
+| ---------------- | ------------------------------ |
+| FIFO             | Basic queue operations         |
+| Circular Queue   | Reuse array space              |
+| Deque            | Insert/remove from both ends   |
+| BFS              | Graph and tree traversal       |
+| Multi-source BFS | Rotting Oranges, 01 Matrix     |
+| Min Heap         | Smallest element first         |
+| Max Heap         | Largest element first          |
+| Priority Queue   | Priority-based processing      |
+| Monotonic Deque  | Sliding window maximum/minimum |
+
+## **Java Queue Implementation**
+
+For interview solutions, prefer `ArrayDeque` for a normal queue.
+
+```
+Queue<Integer> queue = new ArrayDeque<>();
+
+queue.offer(10);
+queue.offer(20);
+queue.offer(30);
+
+int front = queue.peek();
+
+int removed = queue.poll();
+
+boolean empty = queue.isEmpty();
+```
+
+For deque:
+
+```
+Deque<Integer> deque = new ArrayDeque<>();
+
+deque.offerFirst(10);
+deque.offerLast(20);
+
+deque.pollFirst();
+deque.pollLast();
+```
+
+For priority queue:
+
+```
+PriorityQueue<Integer> minHeap = new PriorityQueue<>();
+
+PriorityQueue<Integer> maxHeap =
+        new PriorityQueue<>(Collections.reverseOrder());
+```
+
+## **Completion Rule**
+
+For every queue question:
+
+1. Identify the correct queue type.
+2. Understand insertion and removal order.
+3. Identify whether FIFO or priority-based processing is needed.
+4. Track visited elements when implementing BFS.
+5. Identify whether level-by-level processing is required.
+6. Analyze time and space complexity.
+7. Implement the optimal Java solution independently.
+
+## **When Is Your Queue Foundation Strong?**
+
+You should be able to solve these six problems without help:
+
+- Implement Queue using Stacks – 232
+- Design Circular Queue – 622
+- Binary Tree Level Order Traversal – 102
+- Rotting Oranges – 994
+- Number of Islands – 200
+- Sliding Window Maximum – 239
+
+**My recommendation:** Give special attention to **BFS, Deque, and Priority Queue**. These three patterns cover a large portion of queue-related interview problems.
+
+One important distinction: Queue is not limited to FIFO implementation questions. In interviews, its biggest applications are BFS traversal and shortest-path problems in unweighted graphs.
