@@ -113,21 +113,21 @@ Most Important 15 Questions
 
 Follow this order first:
 
-1. Maximum Sum Subarray of Size K
-2. First Negative Number in Every Window of Size K
-3. Maximum of All Subarrays of Size K
-4. Longest Subarray with Sum K
-5. Minimum Size Subarray Sum
-6. Longest Substring Without Repeating Characters
-7. Longest Substring with At Most K Distinct Characters
-8. Longest Repeating Character Replacement
-9. Minimum Window Substring
-10. Permutation in String
-11. Find All Anagrams in a String
-12. Fruit Into Baskets
-13. Binary Subarrays With Sum
-14. Subarrays with K Different Integers
-15. Sliding Window Maximum
+1. LeetCode 643 – Maximum Sum Subarray of Size K
+2. GeeksforGeeks – First Negative Number in Every Window of Size K
+3. LeetCode 239 – Sliding Window Maximum (Maximum of All Subarrays of Size K)
+4. GeeksforGeeks – Longest Subarray with Sum K
+5. LeetCode 209 – Minimum Size Subarray Sum
+6. LeetCode 3 – Longest Substring Without Repeating Characters
+7. LeetCode 340 – Longest Substring with At Most K Distinct Characters
+8. LeetCode 424 – Longest Repeating Character Replacement
+9. LeetCode 76 – Minimum Window Substring
+10. LeetCode 567 – Permutation in String
+11. LeetCode 438 – Find All Anagrams in a String
+12. LeetCode 904 – Fruit Into Baskets
+13. LeetCode 930 – Binary Subarrays With Sum
+14. LeetCode 992 – Subarrays with K Different Integers
+15. LeetCode 239 – Sliding Window Maximum
 
 
 12-Day Practice Plan

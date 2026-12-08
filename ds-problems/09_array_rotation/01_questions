@@ -1,0 +1,107 @@
+Understood. You want **Rotated Binary Search problems only** — not general array rotation or circular array problems.
+
+# **Rotated Binary Search – Practice List**
+
+**Total target:** 15 questions\
+**Minimum strong foundation:** 8 questions\
+**Estimated time:** 7–10 days
+
+## **Pattern 1: Basic Rotated Binary Search**
+
+1. Search in Rotated Sorted Array — **LeetCode 33**
+2. Search in Rotated Sorted Array II — **LeetCode 81**
+3. Find Minimum in Rotated Sorted Array — **LeetCode 153**
+4. Find Minimum in Rotated Sorted Array II — **LeetCode 154**
+
+**What this pattern teaches:**
+
+- Identify which half is sorted.
+- Decide whether the target lies in the sorted half.
+- Handle duplicate elements.
+- Find the minimum element using binary search.
+
+## **Pattern 2: Pivot-Based Binary Search**
+
+5. Find the Rotation Count in a Rotated Sorted Array — **GFG**
+6. Find Pivot in a Rotated Sorted Array — **GFG**
+7. Search in a Nearly Sorted Array — **GFG**
+8. Find Peak Element — **LeetCode 162**
+
+**What this pattern teaches:**
+
+- Find the index of the smallest element.
+- Calculate the number of rotations.
+- Understand pivot-based searching.
+- Handle partially ordered arrays.
+
+## **Pattern 3: Advanced Binary Search Variations**
+
+9. Search a 2D Matrix — **LeetCode 74**
+10. Search a 2D Matrix II — **LeetCode 240**
+11. Find First and Last Position of Element in Sorted Array — **LeetCode 34**
+12. Find K Closest Elements — **LeetCode 658**
+13. Single Element in a Sorted Array — **LeetCode 540**
+14. Median of Two Sorted Arrays — **LeetCode 4**
+15. Find Minimum in Rotated Sorted Array II — **LeetCode 154** (duplicate values)
+
+## **Most Important 8 Questions**
+
+| Order | Problem                                 | LeetCode |
+| ----- | --------------------------------------- | -------- |
+| 1     | Search in Rotated Sorted Array          | 33       |
+| 2     | Find Minimum in Rotated Sorted Array    | 153      |
+| 3     | Search in Rotated Sorted Array II       | 81       |
+| 4     | Find Minimum in Rotated Sorted Array II | 154      |
+| 5     | Find Rotation Count                     | GFG      |
+| 6     | Find Pivot                              | GFG      |
+| 7     | Find Peak Element                       | 162      |
+| 8     | Single Element in a Sorted Array        | 540      |
+
+## **The 4 core concepts to master**
+
+**1. Identify the sorted half**
+
+Example
+
+## **4**
+
+## **5**
+
+## **6**
+
+## **7**
+
+## **0**
+
+## **1**
+
+## **2**
+
+Sorted left half
+
+Sorted right half
+
+**2. Find the pivot**
+
+Find the smallest element, which identifies the rotation point.
+
+**3. Handle duplicates**
+
+When `arr[left] == arr[mid] == arr[right]`, shrink both boundaries.
+
+**4. Search using binary search**
+
+Determine the sorted half and eliminate the half that cannot contain the target.
+
+## **Recommended learning sequence**
+
+1. LeetCode 33 – Understand the fundamental rotated binary search.
+2. LeetCode 153 – Find the minimum element.
+3. GFG – Find rotation count.
+4. GFG – Find pivot.
+5. LeetCode 81 – Handle duplicates.
+6. LeetCode 154 – Find minimum with duplicates.
+7. LeetCode 162 – Peak element.
+8. LeetCode 540 – Single element in sorted array.
+
+**My recommendation:** Spend maximum time on LeetCode 33 and 153. Once you understand these two problems deeply, the remaining rotated-array binary search variations become much easier.
