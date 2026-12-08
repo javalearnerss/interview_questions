@@ -1,0 +1,67 @@
+Link for questions :  https://github.com/ashishps1/awesome-low-level-design
+
+
+
+Low Level Design Interview Problems
+
+Easy Problems
+  1.  Design Parking Lot
+  2.  Design Stack Overflow
+  3.  Design a Vending Machine
+  4.  Design Logging Framework
+  5.  Design Traffic Signal Control System
+  6.  Design Coffee Vending Machine
+  7.  Design a Task Management System
+
+Medium Problems
+  1.   Design ATM
+  2.   Design LinkedIn
+  3.   Design LRU Cache
+  4.   Design Tic Tac Toe Game
+  5.   Design Pub Sub System
+  6.   Design an Elevator System
+  7.   Design Car Rental System
+  8.   Design an Online Auction System
+  9.   Design Hotel Management System
+  10.  Design a Digital Wallet Service
+  11.  Design Airline Management System
+  12.  Design a Library Management System
+  13.  Design a Social Network like Facebook
+  14.  Design Restaurant Management System
+  15.  Design a Concert Ticket Booking System
+
+Hard Problems
+   1.  Design CricInfo
+   2.  Design Splitwise
+   3.  Design Chess Game
+   4.  Design a Snake and Ladder game
+   5.  Design Ride-Sharing Service like Uber
+   6.  Design Course Registration System
+   7.  Design Movie Ticket Booking System
+   8.  Design Online Shopping System like Amazon
+   9.  Design Online Stock Brokerage System
+   10. Design Music Streaming Service like Spotify
+   11. Design Online Food Delivery Service like Swiggy
+
+
+Most Asked System Design Questions for 10+ Years (Product + Cloud Companies)
+1.  Order Management System
+2.  Payment Processing System
+3.  URL Shortener
+4.  Notification System
+5.  Distributed Cache
+6.  API Gateway
+7.  Service Mesh
+8.  Kafka-like Messaging System
+9.  Observability Platform
+10. Multi-Region Architecture
+11. Ride Booking System
+12. Food Delivery Platform
+13. Real-Time Chat System
+13. Inventory Management System
+15. Rate Limiter
+16. Logging Platform
+17. Metrics Platform
+18. Cloud Storage System
+19. CI/CD Platform
+20. E-commerce Platform
