@@ -1,0 +1,44 @@
+Queue – LeetCode Questions (30)
+Target: 30 problems covering all major Queue patterns, from beginner to advanced.
+
+1. Basic Queue & BFS
+1. LeetCode 933 – Number of Recent Calls
+2. LeetCode 225 – Implement Stack using Queues
+3. LeetCode 232 – Implement Queue using Stacks
+4. LeetCode 346 – Moving Average from Data Stream
+5. LeetCode 622 – Design Circular Queue
+6. LeetCode 641 – Design Circular Deque
+
+2. BFS – Binary Tree
+7. LeetCode 102 – Binary Tree Level Order Traversal
+8. LeetCode 103 – Binary Tree Zigzag Level Order Traversal
+9. LeetCode 199 – Binary Tree Right Side View
+10. LeetCode 515 – Find Largest Value in Each Tree Row
+11. LeetCode 637 – Average of Levels in Binary Tree
+
+3. BFS – Graph & Matrix
+12. LeetCode 994 – Rotting Oranges
+13. LeetCode 542 – 01 Matrix
+14. LeetCode 1091 – Shortest Path in Binary Matrix
+15. LeetCode 200 – Number of Islands
+16. LeetCode 133 – Clone Graph
+17. LeetCode 127 – Word Ladder
+18. LeetCode 752 – Open the Lock
+
+4. Monotonic Queue / Deque
+19. LeetCode 239 – Sliding Window Maximum
+20. LeetCode 1438 – Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+21. LeetCode 862 – Shortest Subarray with Sum at Least K
+22. LeetCode 1696 – Jump Game VI
+23. LeetCode 1425 – Constrained Subsequence Sum
+
+5. Queue – Simulation & Scheduling
+24. LeetCode 649 – Dota2 Senate
+25. LeetCode 621 – Task Scheduler
+26. LeetCode 2073 – Time Needed to Buy Tickets
+27. LeetCode 1700 – Number of Students Unable to Eat Lunch
+28. LeetCode 950 – Reveal Cards In Increasing Order
+
+6. Advanced Queue Problems
+29. LeetCode 1161 – Maximum Level Sum of a Binary Tree
+30. LeetCode 815 – Bus Routes

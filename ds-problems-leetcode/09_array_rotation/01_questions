@@ -1,0 +1,29 @@
+Rotated Binary Search – LeetCode Questions (20)
+
+1. Basic Rotated Binary Search
+1. LeetCode 33 – Search in Rotated Sorted Array
+2. LeetCode 81 – Search in Rotated Sorted Array II
+3. LeetCode 153 – Find Minimum in Rotated Sorted Array
+4. LeetCode 154 – Find Minimum in Rotated Sorted Array II
+
+2. Search in Rotated Array – Variations
+5. Search in Rotated Sorted Array – Find Rotation Count
+6. Find Maximum Element in Rotated Sorted Array
+7. Find Pivot Index in Rotated Sorted Array
+8. Search an Element in Rotated Sorted Array with Duplicates
+9. Find the Index of Minimum Element in Rotated Sorted Array
+
+3. Binary Search on Rotated Arrays – Advanced
+10. LeetCode 33 – Search in Rotated Sorted Array (Optimized)
+11. LeetCode 81 – Search in Rotated Sorted Array II (Duplicate Handling)
+12. LeetCode 153 – Find Minimum in Rotated Sorted Array (Without Duplicates)
+13. LeetCode 154 – Find Minimum in Rotated Sorted Array II (With Duplicates)
+
+4. Related Binary Search Problems
+14. LeetCode 162 – Find Peak Element
+15. LeetCode 852 – Peak Index in a Mountain Array
+16. LeetCode 1095 – Find in Mountain Array
+17. LeetCode 540 – Single Element in a Sorted Array
+18. LeetCode 4 – Median of Two Sorted Arrays
+19. LeetCode 704 – Binary Search
+20. LeetCode 34 – Find First and Last Position of Element in Sorted Array

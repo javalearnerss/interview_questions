@@ -1,0 +1,43 @@
+Backtracking – LeetCode Questions (30)
+Target: 30 problems covering all major Backtracking patterns, from beginner to advanced.
+1. Basic Backtracking – Subsets & Combinations
+1. LeetCode 78 – Subsets
+2. LeetCode 90 – Subsets II
+3. LeetCode 77 – Combinations
+4. LeetCode 39 – Combination Sum
+5. LeetCode 40 – Combination Sum II
+
+2. Permutations
+6. LeetCode 46 – Permutations
+7. LeetCode 47 – Permutations II
+8. LeetCode 31 – Next Permutation
+9. LeetCode 784 – Letter Case Permutation
+10. LeetCode 1079 – Letter Tile Possibilities
+
+3. String Backtracking
+11. LeetCode 17 – Letter Combinations of a Phone Number
+12. LeetCode 22 – Generate Parentheses
+13. LeetCode 131 – Palindrome Partitioning
+14. LeetCode 93 – Restore IP Addresses
+15. LeetCode 282 – Expression Add Operators
+
+4. Grid & Matrix Backtracking
+16. LeetCode 79 – Word Search
+17. LeetCode 212 – Word Search II
+18. LeetCode 980 – Unique Paths III
+19. LeetCode 1219 – Path with Maximum Gold
+20. LeetCode 200 – Number of Islands
+
+5. Constraint-Based Backtracking
+21. LeetCode 51 – N-Queens
+22. LeetCode 52 – N-Queens II
+23. LeetCode 37 – Sudoku Solver
+24. LeetCode 36 – Valid Sudoku
+25. LeetCode 473 – Matchsticks to Square
+
+6. Advanced Backtracking
+26. LeetCode 698 – Partition to K Equal Sum Subsets
+27. LeetCode 1239 – Maximum Length of a Concatenated String with Unique Characters
+28. LeetCode 140 – Word Break II
+29. LeetCode 216 – Combination Sum III
+30. LeetCode 526 – Beautiful Arrangement

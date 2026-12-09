@@ -1,0 +1,43 @@
+Dynamic Programming (DP) – LeetCode Questions (30)
+Target: 30 problems covering all major Dynamic Programming patterns, from beginner to advanced.
+1. 1D Dynamic Programming
+1. LeetCode 70 – Climbing Stairs
+2. LeetCode 509 – Fibonacci Number
+3. LeetCode 746 – Min Cost Climbing Stairs
+4. LeetCode 198 – House Robber
+5. LeetCode 213 – House Robber II
+
+2. Grid / 2D Dynamic Programming
+6. LeetCode 62 – Unique Paths
+7. LeetCode 63 – Unique Paths II
+8. LeetCode 64 – Minimum Path Sum
+9. LeetCode 120 – Triangle
+10. LeetCode 931 – Minimum Falling Path Sum
+
+3. Knapsack Dynamic Programming
+11. LeetCode 416 – Partition Equal Subset Sum
+12. LeetCode 494 – Target Sum
+13. LeetCode 322 – Coin Change
+14. LeetCode 518 – Coin Change II
+15. LeetCode 279 – Perfect Squares
+
+4. Longest Common Subsequence (LCS) Pattern
+16. LeetCode 1143 – Longest Common Subsequence
+17. LeetCode 583 – Delete Operation for Two Strings
+18. LeetCode 72 – Edit Distance
+19. LeetCode 1035 – Uncrossed Lines
+20. LeetCode 1092 – Shortest Common Supersequence
+
+5. Longest Increasing Subsequence (LIS) Pattern
+21. LeetCode 300 – Longest Increasing Subsequence
+22. LeetCode 674 – Longest Continuous Increasing Subsequence
+23. LeetCode 673 – Number of Longest Increasing Subsequence
+24. LeetCode 646 – Maximum Length of Pair Chain
+25. LeetCode 354 – Russian Doll Envelopes
+
+6. Advanced Dynamic Programming
+26. LeetCode 139 – Word Break
+27. LeetCode 152 – Maximum Product Subarray
+28. LeetCode 312 – Burst Balloons
+29. LeetCode 647 – Palindromic Substrings
+30. LeetCode 516 – Longest Palindromic Subsequence
